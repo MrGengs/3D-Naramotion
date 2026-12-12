@@ -4,3 +4,18 @@ PINGGUL (11 Des) — hanya MPU6050 + LED strip (seperti pergelangan), tanpa ESP.
 - Tutup + akrilik: sama dengan pergelangan. Tutup_Pinggul_datar.stl = salinan Tutup_MPU_v8_datar.stl (datar penuh, 4 lubang Ø2,4). Akrilik = Lengan/Pergelangan_Tangan/pergelangan.* (polos, tidak ada jendela) = potongan pergelangan ke-3 di Akrilik_Cutting.*.
 - Penahan MPU (lantai kantong) masih menunggu tebal modul MPU (sama seperti pergelangan).
 - Dibuat dgn build_pinggul_mpu.py. Belum diuji cetak. Cetak dasar di bed.
+
+GESPER (12 Des) — Casing_Pinggul_Gesper.stl: casing pinggul ditempel di MUKA GESPER (ratchet), bukan di tali. Isi rongga, tutup, akrilik, lubang kabel = sama dgn Casing_Pinggul_MPU.
+- Ukuran gesper: muka 71,0 x 40,5; area polos (tinggi) 27,8; pola timbul tipis di tepi atas/bawah, panjang 49; tebal pelat 5,2; lengkung h 3,4/4,9 -> R ~154 mm.
+- Dasar melengkung R154 (celah rata ~2,9 mm di ujung kalau dasar datar). Ceruk 0,5 mm di atas area pola (|y|>13,4, |x|<25,5).
+- Bibir pengarah atas/bawah: celah 0,2 ke tepi gesper, tebal 1,6, turun 3 mm menutupi tepi pelat SAJA (tidak masuk ke belakang pelat, karena di situ jalur tali). Sayap 44,1 mm, tebal min 1,2 di puncak.
+- Rekat: 3M VHB di dasar melengkung. Bounds 59,6 x 44,1, z -5,97..10,6.
+- Dibuat dgn build_pinggul_gesper.py. Belum diuji cetak. Cetak TEGAK (dasar melengkung di bawah) + support "touching build plate only" -> support hanya mengisi celah tipis di bawah lengkung (<= ~6 mm), rongga bebas support. JANGAN cetak terbalik: lantai rongga & sayap jadi menggantung.
+
+GESPER JEPIT (12 Des) — Casing_Pinggul_Gesper_Jepit.stl (build_pinggul_gesper_jepit.py): versi KLIK tanpa lem, pengganti versi VHB.
+- Sama dgn versi gesper (dasar R154, ceruk pola), tapi bibir diganti 4 TAB JEPIT (2 per sisi, x -25..-9 dan 9..25, lebar 16 mm; celah di antaranya supaya lentur).
+- Tab: tebal 1,2, celah 0,15 ke tepi pelat, turun sampai 5,3 mm di bawah muka (pelat 5,2) lalu KAIT masuk 0,5 mm menangkap sudut belakang pelat. Tali 2-3 mm lebih ke dalam, jadi kait tidak menyentuh tali. Ujung bawah kait miring untuk masuk.
+- Pasang: tekan lurus sampai klik. Lepas: congkel satu sisi tab ke luar.
+- Bahan disarankan PETG (lebih lentur dari PLA). Kalau terlalu keras/longgar: ubah HOOK_IN (0,3-0,7) atau LIP_T.
+- Cetak TEGAK + support "touching build plate only". Belum diuji cetak.
+- REVISI 12 Des 22:35: yang dijepit HANYA pelat (tebal 5,2-5,3), bukan rangka. Dinding rangka ada tepat di bawah tepi pelat; jorokan pelat melewati dinding cuma ~0,2-0,3 mm (angka o=14 sebelumnya salah ukur). Maka HOOK_IN 0,5 -> 0,2 dan LIP_GAP 0,15 -> 0,05 (tab menjepit rapat). Kait 0,2 mm di FDM hampir seukuran resolusi -> pegangan terutama dari jepitan tab; uji dulu sebelum dipakai menari. Cadangan: kait tambahan di ceruk ujung kanan (dekat tali masuk) atau versi VHB.
