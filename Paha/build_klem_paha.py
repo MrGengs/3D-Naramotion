@@ -12,7 +12,7 @@ BELT_W,BELT_T=17.5,3.3
 RIB_H=0.7; RIB_B=1.6; RIB_N=9; RIB_P=3.0
 RAIL_GAP=0.5                          # kelonggaran tiap sisi belt
 RAIL_W=1.5; RAIL_TOP=1.0              # rel berhenti 1 mm di bawah langit-langit
-SX,SYP=22.0,10.0                      # lubang pelat (sama dgn lengan)
+SX,SYP=22.0,12.6                      # lubang pelat = lubang pilot casing (44 x 25,2); sebelumnya 10.0 -> tidak pas (13 Des)
 def box(x0,x1,y0,y1,z0,z1): return Manifold.cube((x1-x0,y1-y0,z1-z0)).translate((x0,y0,z0))
 def cyl(x,y,r,z0,z1,n=48): return Manifold.cylinder(z1-z0,r,r,n).translate((x,y,z0))
 rr=CrossSection.square((52-4.4,32-4.4),center=True).offset(2.2,circular_segments=48)

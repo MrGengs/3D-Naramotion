@@ -1,8 +1,8 @@
 PAHA (12 Des) — ESP + baterai, sama seperti lengan. Belt kulit gesper jarum 17,5 x 3,3 mm.
 - Casing_Paha_tinggi_24.stl = Lengan/Casing_Lengan_tinggi_24.stl + dudukan SWITCH BARU (lihat SWITCH di bawah) (sudah termasuk 4 tiang klem r2,5 di (+-22, +-12,6) dari pusat klem (-23,5; -6), terowongan 3,8 mm). Kalau casing lengan berubah: jalankan ulang build_switch_paha.py (membaca casing lengan, menulis casing paha).
-- Tutup & akrilik: pakai milik lengan (Lengan/Tutup_Casing_Lengan_datar.stl, Lengan/Akrilik/lengan.*).
+- Tutup atas: Paha/Tutup_Paha_datar.stl (13 Des) = salinan tutup datar lengan, 54,8 x 35,8 x 2 mm, 4 lubang baut d2,5 di (+-24,3, +-14,8) dari pusat tutup (dekat 4 sudut). Akrilik: pakai milik lengan (Lengan/Akrilik/lengan.*).
 - Baut: Lengan/Baut_M2x10_lengan_cetak_x5.stl, dipotong ke 5,5 mm seperti lengan (tebal pelat & terowongan sama).
-- Penjepit_Strap_Paha.stl (BARU, build_klem_paha.py): pelat 52 x 32 x 2, 4 lubang d2,7 + kepala terbenam d4,5 di (+-22, +-10). Pad dihapus; 9 garis segitiga (alas 1,6, tinggi 0,7, jarak 3) langsung di muka pelat, panjang 18,5 -> celah jepit 3,1 mm (belt 3,3 terjepit 0,2). REL SAMPING (lebar 1,5, tinggi 2,8, berhenti 1 mm di bawah langit-langit) di kiri-kanan belt, bebas antar rel 18,5 mm (longgar 0,5/sisi) supaya belt tidak geser.
+- Penjepit_Strap_Paha.stl (BARU, build_klem_paha.py): pelat 52 x 32 x 2, 4 lubang d2,7 + kepala terbenam d4,5 di (+-22, +-12,6) = sama dgn lubang pilot casing (diperbaiki 13 Des; sebelumnya +-10 tidak pas). Pad dihapus; 9 garis segitiga (alas 1,6, tinggi 0,7, jarak 3) langsung di muka pelat, panjang 18,5 -> celah jepit 3,1 mm (belt 3,3 terjepit 0,2). REL SAMPING (lebar 1,5, tinggi 2,8, berhenti 1 mm di bawah langit-langit) di kiri-kanan belt, bebas antar rel 18,5 mm (longgar 0,5/sisi) supaya belt tidak geser.
 - Belt lewat searah sisi pendek casing (Y), sama seperti strap lengan -> sisi panjang casing sejajar paha.
 - Terlalu longgar/keras: ubah RIB_H (celah = 3,8 - RIB_H). Cetak pelat sisi kepala sekrup di bed. Belum diuji cetak.
 
