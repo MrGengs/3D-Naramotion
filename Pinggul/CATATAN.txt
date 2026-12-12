@@ -1,0 +1,6 @@
+PINGGUL (11 Des) — hanya MPU6050 + LED strip (seperti pergelangan), tanpa ESP. Ikat pinggang DILEM di dasar rata.
+- Casing_Pinggul_MPU.stl : 59,6 x 33,6 mm (R2,2), tinggi 10,6 mm (pergelangan 14,8 + terowongan strap, jadi jauh lebih rendah). Isi rongga sama dgn pergelangan: kantong MPU 21,8 x 17, alur LED 48 x 10,8 (alas strip), 4 pilot sekrup M2 di (+-26,2; +-12,6), lantai 1,6 mm. Dasar RATA 59,6 x 33,6 untuk dilem ke ikat pinggang (lebar belt 38 mm > 33,6 jadi muat; belt tipikal 3-4 mm tebal tidak jadi masalah karena dilem). Tepi bawah dichamfer 0,8 mm.
+- Lubang kabel HORIZONTAL di dinding PANJANG (sisi y negatif, sisi kantong MPU): lubang tembus tertutup lebar 7 x tinggi 4 mm (x -16..-9, tepi bawah 1 mm di atas lantai); kabel masuk lurus dari samping ke ruang kiri kantong MPU. Kalau mau di dinding panjang yang satunya, mirror Y.
+- Tutup + akrilik: sama dengan pergelangan. Tutup_Pinggul_datar.stl = salinan Tutup_MPU_v8_datar.stl (datar penuh, 4 lubang Ø2,4). Akrilik = Lengan/Pergelangan_Tangan/pergelangan.* (polos, tidak ada jendela) = potongan pergelangan ke-3 di Akrilik_Cutting.*.
+- Penahan MPU (lantai kantong) masih menunggu tebal modul MPU (sama seperti pergelangan).
+- Dibuat dgn build_pinggul_mpu.py. Belum diuji cetak. Cetak dasar di bed.
