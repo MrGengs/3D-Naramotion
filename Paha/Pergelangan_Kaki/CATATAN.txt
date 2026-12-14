@@ -1,0 +1,6 @@
+PERGELANGAN KAKI (13 Des) — sama dgn pergelangan tangan v8 (hanya MPU6050 + LED strip, kabel ke ESP di paha). Strap 38 x 1 mm (tangan 36 x 2).
+- Wadah_MPU_Kaki.stl = SALINAN Lengan/Pergelangan_Tangan/Wadah_MPU_v8_klem.stl (tidak diubah): 59,6 x 33,6, tinggi 14,8, 4 tiang sekrup r2,5 di (+-22, +-12,6), rusuk langit-langit terowongan di z 3,0.
+- Penjepit_Strap_Kaki.stl (BARU, build_klem_kaki.py): sama dgn Penjepit_Strap_v8 tapi pad dinaikkan 1 mm (PAD_TOP 1,1 -> 2,1) -> celah jepit 0,9 mm (strap 1 mm sedikit terjepit). Tebal total pelat 4,1 mm.
+- Lebar strap 38 muat di antara tiang sekrup (bebas 39 mm, 0,5 mm/sisi) -> tiang sekalian jadi pengarah strap.
+- Tutup, akrilik, baut: pakai milik pergelangan tangan (Tutup_MPU_v8_datar.stl, Akrilik pergelangan.*, Baut_M2x5_cetak_x5.stl / baut logam M2 x 5). Panjang baut tidak berubah (tebal pelat di lubang sekrup tetap 2 mm).
+- Terlalu longgar/keras: ubah STRAP_T atau PAD_TOP di build_klem_kaki.py. Cetak pelat sisi kepala sekrup di bed. Belum diuji cetak.
